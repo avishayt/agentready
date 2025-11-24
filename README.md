@@ -46,7 +46,7 @@ git push
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/agentready.git
+git clone https://github.com/ambient-code/agentready.git
 cd agentready
 
 # Create virtual environment
@@ -66,13 +66,13 @@ For one-time analysis without infrastructure changes:
 agentready .
 
 # Assess another repository
-agentready /path/to/your/repo
+agentready assess /path/to/your/repo
 
 # Specify custom configuration
-agentready /path/to/repo --config my-config.yaml
+agentready assess /path/to/repo --config my-config.yaml
 
 # Custom output directory
-agentready /path/to/repo --output-dir ./reports
+agentready assess /path/to/repo --output-dir ./reports
 ```
 
 ### Example Output
